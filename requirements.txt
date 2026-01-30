@@ -1,0 +1,13 @@
+
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+openpyxl   # Required to read Excel files (.xlsx)
+scipy      # Required for spearmanr correlation
+#added this for building API 30/01
+fastapi==0.109.0
+uvicorn==0.27.0
+python-multipart==0.0.6

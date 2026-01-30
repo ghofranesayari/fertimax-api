@@ -1,0 +1,911 @@
+N° tube,Predicted_Fertility,Risk_Level
+1,62.15,🔴 High Risk
+2,80.49,🟡 Warning
+3,51.53,🔴 High Risk
+5,80.15,🟡 Warning
+6,82.18,🟡 Warning
+7,78.46,🟡 Warning
+8,80.18,🟡 Warning
+9,79.27,🟡 Warning
+10,54.49,🔴 High Risk
+11,77.65,🟡 Warning
+12,79.89,🟡 Warning
+13,76.18,🟡 Warning
+14,77.56,🟡 Warning
+15,77.94,🟡 Warning
+16,79.95,🟡 Warning
+17,75.45,🟡 Warning
+18,67.45,🔴 High Risk
+19,80.59,🟡 Warning
+20,81.38,🟡 Warning
+21,82.82,🟡 Warning
+22,79.5,🟡 Warning
+23,81.38,🟡 Warning
+24,66.12,🔴 High Risk
+25,67.91,🔴 High Risk
+26,76.81,🟡 Warning
+27,67.1,🔴 High Risk
+28,80.8,🟡 Warning
+29,83.98,🟡 Warning
+30,84.82,🟡 Warning
+31,83.85,🟡 Warning
+33,84.35,🟡 Warning
+34,65.5,🔴 High Risk
+35,79.04,🟡 Warning
+36,70.65,🔴 High Risk
+37,80.44,🟡 Warning
+38,83.21,🟡 Warning
+40,87.62,🟡 Warning
+41,67.49,🔴 High Risk
+42,80.83,🟡 Warning
+43,62.16,🔴 High Risk
+44,67.56,🔴 High Risk
+45,78.43,🟡 Warning
+46,86.08,🟡 Warning
+47,81.2,🟡 Warning
+48,64.07,🔴 High Risk
+49,70.55,🔴 High Risk
+50,66.04,🔴 High Risk
+51,64.6,🔴 High Risk
+53,66.42,🔴 High Risk
+54,66.56,🔴 High Risk
+55,64.42,🔴 High Risk
+56,50.07,🔴 High Risk
+57,86.0,🟡 Warning
+59,65.52,🔴 High Risk
+60,80.4,🟡 Warning
+61,75.76,🟡 Warning
+62,27.62,🔴 High Risk
+63,77.62,🟡 Warning
+64,91.02,🟢 Safe
+65,87.78,🟡 Warning
+66,85.9,🟡 Warning
+67,67.62,🔴 High Risk
+68,84.94,🟡 Warning
+69,86.05,🟡 Warning
+70,62.18,🔴 High Risk
+71,63.54,🔴 High Risk
+72,67.08,🔴 High Risk
+73,65.53,🔴 High Risk
+74,74.64,🔴 High Risk
+75,86.97,🟡 Warning
+76,65.64,🔴 High Risk
+77,70.22,🔴 High Risk
+78,68.68,🔴 High Risk
+79,72.65,🔴 High Risk
+81,87.32,🟡 Warning
+82,81.53,🟡 Warning
+83,86.93,🟡 Warning
+84,83.83,🟡 Warning
+85,67.79,🔴 High Risk
+86,83.65,🟡 Warning
+87,81.6,🟡 Warning
+88,84.95,🟡 Warning
+90,84.42,🟡 Warning
+92,87.33,🟡 Warning
+93,77.01,🟡 Warning
+95,65.75,🔴 High Risk
+96,66.96,🔴 High Risk
+97,80.3,🟡 Warning
+98,49.84,🔴 High Risk
+99,52.98,🔴 High Risk
+100,53.32,🔴 High Risk
+101,80.58,🟡 Warning
+103,85.62,🟡 Warning
+104,78.78,🟡 Warning
+105,81.76,🟡 Warning
+106,66.81,🔴 High Risk
+107,66.9,🔴 High Risk
+109,82.05,🟡 Warning
+110,81.07,🟡 Warning
+111,81.8,🟡 Warning
+112,81.85,🟡 Warning
+113,79.69,🟡 Warning
+114,79.25,🟡 Warning
+115,84.74,🟡 Warning
+116,83.96,🟡 Warning
+117,84.22,🟡 Warning
+118,84.13,🟡 Warning
+119,84.74,🟡 Warning
+120,81.6,🟡 Warning
+121,79.48,🟡 Warning
+122,82.13,🟡 Warning
+123,80.41,🟡 Warning
+124,73.91,🔴 High Risk
+125,79.29,🟡 Warning
+126,81.19,🟡 Warning
+127,82.0,🟡 Warning
+128,78.91,🟡 Warning
+129,52.92,🔴 High Risk
+130,61.17,🔴 High Risk
+131,62.33,🔴 High Risk
+132,78.01,🟡 Warning
+133,78.72,🟡 Warning
+134,78.97,🟡 Warning
+135,81.38,🟡 Warning
+136,83.53,🟡 Warning
+137,76.76,🟡 Warning
+138,81.61,🟡 Warning
+139,77.56,🟡 Warning
+140,65.88,🔴 High Risk
+141,72.15,🔴 High Risk
+142,84.49,🟡 Warning
+143,83.72,🟡 Warning
+146,81.06,🟡 Warning
+147,85.73,🟡 Warning
+148,87.28,🟡 Warning
+149,85.91,🟡 Warning
+150,86.84,🟡 Warning
+151,85.13,🟡 Warning
+152,83.61,🟡 Warning
+153,83.67,🟡 Warning
+154,84.56,🟡 Warning
+155,86.01,🟡 Warning
+156,82.79,🟡 Warning
+157,59.55,🔴 High Risk
+158,82.96,🟡 Warning
+159,83.89,🟡 Warning
+160,83.14,🟡 Warning
+161,83.8,🟡 Warning
+162,76.14,🟡 Warning
+163,76.76,🟡 Warning
+164,81.45,🟡 Warning
+165,77.78,🟡 Warning
+166,84.07,🟡 Warning
+167,78.05,🟡 Warning
+168,85.27,🟡 Warning
+169,83.32,🟡 Warning
+170,87.2,🟡 Warning
+171,79.56,🟡 Warning
+172,81.32,🟡 Warning
+173,66.36,🔴 High Risk
+174,72.46,🔴 High Risk
+175,70.02,🔴 High Risk
+176,65.86,🔴 High Risk
+177,69.14,🔴 High Risk
+178,69.29,🔴 High Risk
+179,83.22,🟡 Warning
+180,64.7,🔴 High Risk
+181,65.07,🔴 High Risk
+182,68.63,🔴 High Risk
+183,67.88,🔴 High Risk
+185,83.33,🟡 Warning
+186,86.83,🟡 Warning
+187,86.44,🟡 Warning
+188,87.28,🟡 Warning
+189,84.32,🟡 Warning
+190,89.02,🟢 Safe
+191,88.67,🟢 Safe
+192,87.27,🟡 Warning
+193,72.03,🔴 High Risk
+194,58.45,🔴 High Risk
+195,68.33,🔴 High Risk
+196,69.13,🔴 High Risk
+197,80.51,🟡 Warning
+198,88.55,🟢 Safe
+199,89.31,🟢 Safe
+200,89.37,🟢 Safe
+201,89.72,🟢 Safe
+202,65.82,🔴 High Risk
+203,79.41,🟡 Warning
+204,77.12,🟡 Warning
+205,64.25,🔴 High Risk
+206,80.51,🟡 Warning
+207,82.4,🟡 Warning
+208,68.54,🔴 High Risk
+209,67.66,🔴 High Risk
+210,62.21,🔴 High Risk
+211,65.57,🔴 High Risk
+212,57.55,🔴 High Risk
+213,78.05,🟡 Warning
+214,69.16,🔴 High Risk
+215,81.31,🟡 Warning
+216,67.94,🔴 High Risk
+217,88.4,🟢 Safe
+218,85.4,🟡 Warning
+219,79.56,🟡 Warning
+220,61.49,🔴 High Risk
+221,66.41,🔴 High Risk
+222,81.72,🟡 Warning
+223,83.84,🟡 Warning
+224,87.57,🟡 Warning
+225,85.01,🟡 Warning
+226,83.96,🟡 Warning
+227,78.28,🟡 Warning
+228,83.89,🟡 Warning
+229,82.96,🟡 Warning
+230,84.34,🟡 Warning
+231,81.57,🟡 Warning
+232,80.31,🟡 Warning
+234,81.24,🟡 Warning
+235,78.22,🟡 Warning
+236,79.72,🟡 Warning
+238,84.94,🟡 Warning
+239,87.59,🟡 Warning
+240,42.87,🔴 High Risk
+241,82.18,🟡 Warning
+242,83.1,🟡 Warning
+243,82.18,🟡 Warning
+244,32.03,🔴 High Risk
+245,81.9,🟡 Warning
+246,83.98,🟡 Warning
+247,76.8,🟡 Warning
+248,82.26,🟡 Warning
+249,77.29,🟡 Warning
+250,82.3,🟡 Warning
+251,84.62,🟡 Warning
+252,85.21,🟡 Warning
+253,83.32,🟡 Warning
+254,86.79,🟡 Warning
+255,83.5,🟡 Warning
+256,87.16,🟡 Warning
+257,87.34,🟡 Warning
+258,84.95,🟡 Warning
+260,87.12,🟡 Warning
+261,81.72,🟡 Warning
+262,85.81,🟡 Warning
+263,80.58,🟡 Warning
+264,85.31,🟡 Warning
+265,82.56,🟡 Warning
+267,85.73,🟡 Warning
+268,77.44,🟡 Warning
+269,85.94,🟡 Warning
+270,82.93,🟡 Warning
+271,84.04,🟡 Warning
+272,80.05,🟡 Warning
+273,87.66,🟡 Warning
+274,87.6,🟡 Warning
+275,86.55,🟡 Warning
+276,85.42,🟡 Warning
+277,79.36,🟡 Warning
+278,82.7,🟡 Warning
+279,82.21,🟡 Warning
+280,86.99,🟡 Warning
+281,82.43,🟡 Warning
+282,82.12,🟡 Warning
+283,80.41,🟡 Warning
+284,84.96,🟡 Warning
+285,78.49,🟡 Warning
+286,78.91,🟡 Warning
+287,82.79,🟡 Warning
+288,58.19,🔴 High Risk
+289,83.1,🟡 Warning
+290,80.87,🟡 Warning
+291,84.14,🟡 Warning
+292,81.07,🟡 Warning
+293,77.87,🟡 Warning
+294,83.18,🟡 Warning
+295,86.19,🟡 Warning
+296,83.06,🟡 Warning
+297,86.22,🟡 Warning
+299,82.86,🟡 Warning
+300,86.97,🟡 Warning
+301,83.59,🟡 Warning
+304,82.96,🟡 Warning
+305,84.66,🟡 Warning
+306,87.61,🟡 Warning
+307,80.58,🟡 Warning
+308,87.98,🟡 Warning
+310,79.53,🟡 Warning
+311,81.11,🟡 Warning
+312,79.03,🟡 Warning
+313,62.33,🔴 High Risk
+315,65.28,🔴 High Risk
+316,64.72,🔴 High Risk
+317,82.86,🟡 Warning
+318,64.86,🔴 High Risk
+319,74.0,🔴 High Risk
+320,71.16,🔴 High Risk
+321,71.89,🔴 High Risk
+322,68.65,🔴 High Risk
+323,78.26,🟡 Warning
+324,56.43,🔴 High Risk
+326,84.55,🟡 Warning
+327,83.2,🟡 Warning
+328,78.02,🟡 Warning
+330,74.7,🔴 High Risk
+331,79.86,🟡 Warning
+332,81.31,🟡 Warning
+333,76.77,🟡 Warning
+334,79.65,🟡 Warning
+335,64.09,🔴 High Risk
+336,79.6,🟡 Warning
+337,79.63,🟡 Warning
+338,66.08,🔴 High Risk
+339,40.97,🔴 High Risk
+1,87.95,🟡 Warning
+2,84.28,🟡 Warning
+3,80.48,🟡 Warning
+4,90.94,🟢 Safe
+5,75.93,🟡 Warning
+6,80.0,🟡 Warning
+8,90.63,🟢 Safe
+9,81.23,🟡 Warning
+10,82.19,🟡 Warning
+11,87.5,🟡 Warning
+12,86.26,🟡 Warning
+13,41.31,🔴 High Risk
+14,82.04,🟡 Warning
+15,89.41,🟢 Safe
+16,88.57,🟢 Safe
+17,82.87,🟡 Warning
+18,82.55,🟡 Warning
+19,84.79,🟡 Warning
+20,83.67,🟡 Warning
+21,87.23,🟡 Warning
+22,85.85,🟡 Warning
+24,88.5,🟢 Safe
+25,90.35,🟢 Safe
+26,93.69,🟢 Safe
+27,89.71,🟢 Safe
+29,87.06,🟡 Warning
+30,79.69,🟡 Warning
+31,90.6,🟢 Safe
+32,86.65,🟡 Warning
+33,90.88,🟢 Safe
+34,88.41,🟢 Safe
+35,92.26,🟢 Safe
+36,84.9,🟡 Warning
+37,86.2,🟡 Warning
+38,88.49,🟢 Safe
+42,84.67,🟡 Warning
+43,85.57,🟡 Warning
+44,95.77,🟢 Safe
+45,67.23,🔴 High Risk
+46,81.03,🟡 Warning
+48,95.86,🟢 Safe
+49,93.4,🟢 Safe
+50,84.47,🟡 Warning
+52,81.6,🟡 Warning
+53,79.37,🟡 Warning
+54,94.39,🟢 Safe
+57,91.91,🟢 Safe
+58,89.5,🟢 Safe
+59,83.56,🟡 Warning
+60,86.1,🟡 Warning
+61,84.82,🟡 Warning
+62,34.6,🔴 High Risk
+63,85.51,🟡 Warning
+64,88.07,🟢 Safe
+65,88.94,🟢 Safe
+66,94.88,🟢 Safe
+68,80.76,🟡 Warning
+69,78.12,🟡 Warning
+70,79.37,🟡 Warning
+71,85.63,🟡 Warning
+72,83.21,🟡 Warning
+73,93.81,🟢 Safe
+74,85.32,🟡 Warning
+75,87.19,🟡 Warning
+76,67.64,🔴 High Risk
+77,92.14,🟢 Safe
+78,88.42,🟢 Safe
+80,82.1,🟡 Warning
+81,92.57,🟢 Safe
+82,85.64,🟡 Warning
+83,82.47,🟡 Warning
+84,86.9,🟡 Warning
+85,86.73,🟡 Warning
+86,94.15,🟢 Safe
+87,87.57,🟡 Warning
+88,72.72,🔴 High Risk
+89,68.7,🔴 High Risk
+90,80.5,🟡 Warning
+91,91.35,🟢 Safe
+92,90.47,🟢 Safe
+93,87.07,🟡 Warning
+94,81.5,🟡 Warning
+95,86.97,🟡 Warning
+96,88.86,🟢 Safe
+99,85.54,🟡 Warning
+100,84.95,🟡 Warning
+101,91.78,🟢 Safe
+102,89.52,🟢 Safe
+103,82.45,🟡 Warning
+104,90.93,🟢 Safe
+105,81.18,🟡 Warning
+106,85.55,🟡 Warning
+107,83.68,🟡 Warning
+108,83.77,🟡 Warning
+109,91.5,🟢 Safe
+110,89.84,🟢 Safe
+111,88.43,🟢 Safe
+113,63.63,🔴 High Risk
+114,87.06,🟡 Warning
+115,86.11,🟡 Warning
+116,80.65,🟡 Warning
+117,79.86,🟡 Warning
+118,79.45,🟡 Warning
+119,91.46,🟢 Safe
+120,94.48,🟢 Safe
+121,84.69,🟡 Warning
+123,86.18,🟡 Warning
+124,85.56,🟡 Warning
+125,85.8,🟡 Warning
+126,90.34,🟢 Safe
+127,90.95,🟢 Safe
+128,86.79,🟡 Warning
+130,88.51,🟢 Safe
+131,88.77,🟢 Safe
+132,87.31,🟡 Warning
+133,87.93,🟡 Warning
+134,89.82,🟢 Safe
+135,90.47,🟢 Safe
+137,88.3,🟢 Safe
+138,82.61,🟡 Warning
+140,87.71,🟡 Warning
+142,87.29,🟡 Warning
+143,81.55,🟡 Warning
+144,91.13,🟢 Safe
+145,83.05,🟡 Warning
+146,85.19,🟡 Warning
+147,87.96,🟡 Warning
+148,88.72,🟢 Safe
+152,88.79,🟢 Safe
+154,91.58,🟢 Safe
+156,77.2,🟡 Warning
+157,70.65,🔴 High Risk
+158,84.37,🟡 Warning
+159,80.59,🟡 Warning
+161,84.88,🟡 Warning
+162,77.0,🟡 Warning
+163,86.25,🟡 Warning
+164,87.12,🟡 Warning
+165,83.23,🟡 Warning
+166,86.23,🟡 Warning
+167,86.22,🟡 Warning
+168,83.86,🟡 Warning
+169,88.71,🟢 Safe
+170,87.72,🟡 Warning
+171,63.55,🔴 High Risk
+172,89.98,🟢 Safe
+173,83.14,🟡 Warning
+175,87.82,🟡 Warning
+176,87.4,🟡 Warning
+177,92.3,🟢 Safe
+178,79.33,🟡 Warning
+179,83.52,🟡 Warning
+181,90.97,🟢 Safe
+182,86.6,🟡 Warning
+183,85.34,🟡 Warning
+184,88.09,🟢 Safe
+185,86.93,🟡 Warning
+186,87.4,🟡 Warning
+187,80.17,🟡 Warning
+188,87.83,🟡 Warning
+189,89.48,🟢 Safe
+190,90.94,🟢 Safe
+191,86.88,🟡 Warning
+192,89.57,🟢 Safe
+193,93.08,🟢 Safe
+194,83.97,🟡 Warning
+195,86.58,🟡 Warning
+196,86.23,🟡 Warning
+198,86.88,🟡 Warning
+199,84.52,🟡 Warning
+200,76.14,🟡 Warning
+202,92.12,🟢 Safe
+203,92.63,🟢 Safe
+204,84.72,🟡 Warning
+205,88.59,🟢 Safe
+206,92.12,🟢 Safe
+207,90.84,🟢 Safe
+208,76.62,🟡 Warning
+209,91.84,🟢 Safe
+210,92.57,🟢 Safe
+211,88.04,🟢 Safe
+212,55.57,🔴 High Risk
+213,87.62,🟡 Warning
+216,78.02,🟡 Warning
+218,91.61,🟢 Safe
+219,52.31,🔴 High Risk
+220,88.23,🟢 Safe
+222,85.16,🟡 Warning
+223,87.14,🟡 Warning
+224,72.95,🔴 High Risk
+226,93.56,🟢 Safe
+227,67.91,🔴 High Risk
+228,89.22,🟢 Safe
+230,82.91,🟡 Warning
+231,84.84,🟡 Warning
+234,77.03,🟡 Warning
+235,69.71,🔴 High Risk
+236,73.59,🔴 High Risk
+237,90.3,🟢 Safe
+238,89.9,🟢 Safe
+239,87.72,🟡 Warning
+240,76.91,🟡 Warning
+242,85.5,🟡 Warning
+243,84.02,🟡 Warning
+244,17.83,🔴 High Risk
+245,77.11,🟡 Warning
+246,86.96,🟡 Warning
+247,87.99,🟡 Warning
+249,82.52,🟡 Warning
+250,70.77,🔴 High Risk
+251,84.32,🟡 Warning
+252,91.3,🟢 Safe
+253,84.83,🟡 Warning
+255,84.02,🟡 Warning
+256,82.63,🟡 Warning
+257,85.34,🟡 Warning
+258,83.31,🟡 Warning
+259,89.86,🟢 Safe
+260,80.39,🟡 Warning
+262,82.45,🟡 Warning
+263,79.73,🟡 Warning
+264,81.36,🟡 Warning
+266,85.93,🟡 Warning
+268,80.92,🟡 Warning
+269,84.58,🟡 Warning
+270,87.53,🟡 Warning
+271,86.99,🟡 Warning
+272,83.91,🟡 Warning
+273,83.58,🟡 Warning
+274,83.1,🟡 Warning
+275,90.94,🟢 Safe
+276,84.06,🟡 Warning
+277,86.61,🟡 Warning
+278,76.92,🟡 Warning
+279,87.45,🟡 Warning
+280,88.65,🟢 Safe
+281,93.74,🟢 Safe
+282,91.68,🟢 Safe
+283,88.28,🟢 Safe
+284,91.67,🟢 Safe
+286,84.28,🟡 Warning
+287,83.34,🟡 Warning
+288,87.5,🟡 Warning
+289,84.54,🟡 Warning
+290,91.11,🟢 Safe
+291,87.33,🟡 Warning
+292,67.36,🔴 High Risk
+293,83.05,🟡 Warning
+296,22.57,🔴 High Risk
+297,81.47,🟡 Warning
+299,88.18,🟢 Safe
+300,93.21,🟢 Safe
+301,86.2,🟡 Warning
+302,82.3,🟡 Warning
+303,84.87,🟡 Warning
+304,86.71,🟡 Warning
+305,89.62,🟢 Safe
+306,92.54,🟢 Safe
+307,76.54,🟡 Warning
+308,83.67,🟡 Warning
+309,88.04,🟢 Safe
+311,81.43,🟡 Warning
+313,90.25,🟢 Safe
+314,85.45,🟡 Warning
+318,94.15,🟢 Safe
+319,90.51,🟢 Safe
+320,87.86,🟡 Warning
+321,81.63,🟡 Warning
+322,87.82,🟡 Warning
+323,75.97,🟡 Warning
+324,88.93,🟢 Safe
+325,94.84,🟢 Safe
+326,90.53,🟢 Safe
+327,91.21,🟢 Safe
+328,81.98,🟡 Warning
+329,87.14,🟡 Warning
+330,88.34,🟢 Safe
+331,90.49,🟢 Safe
+332,88.3,🟢 Safe
+333,90.52,🟢 Safe
+334,84.16,🟡 Warning
+335,88.48,🟢 Safe
+336,88.41,🟢 Safe
+337,82.48,🟡 Warning
+338,86.43,🟡 Warning
+339,55.0,🔴 High Risk
+340,91.93,🟢 Safe
+1,53.3,🔴 High Risk
+2,61.9,🔴 High Risk
+3,82.59,🟡 Warning
+4,83.59,🟡 Warning
+5,53.39,🔴 High Risk
+6,54.82,🔴 High Risk
+7,54.09,🔴 High Risk
+8,53.1,🔴 High Risk
+9,84.18,🟡 Warning
+10,81.25,🟡 Warning
+11,84.24,🟡 Warning
+12,72.23,🔴 High Risk
+13,73.87,🔴 High Risk
+14,66.95,🔴 High Risk
+15,81.99,🟡 Warning
+16,54.44,🔴 High Risk
+17,82.63,🟡 Warning
+18,83.74,🟡 Warning
+19,71.82,🔴 High Risk
+20,84.76,🟡 Warning
+21,86.42,🟡 Warning
+22,84.19,🟡 Warning
+23,81.53,🟡 Warning
+24,79.63,🟡 Warning
+25,79.72,🟡 Warning
+26,82.55,🟡 Warning
+27,80.09,🟡 Warning
+28,80.17,🟡 Warning
+29,50.31,🔴 High Risk
+30,79.53,🟡 Warning
+31,83.58,🟡 Warning
+32,86.73,🟡 Warning
+33,83.89,🟡 Warning
+34,85.78,🟡 Warning
+35,91.27,🟢 Safe
+36,88.15,🟢 Safe
+37,82.59,🟡 Warning
+38,85.86,🟡 Warning
+39,83.34,🟡 Warning
+40,71.23,🔴 High Risk
+42,47.07,🔴 High Risk
+43,57.22,🔴 High Risk
+44,66.75,🔴 High Risk
+45,78.07,🟡 Warning
+47,83.85,🟡 Warning
+48,56.68,🔴 High Risk
+49,50.34,🔴 High Risk
+50,67.94,🔴 High Risk
+51,45.33,🔴 High Risk
+52,85.44,🟡 Warning
+53,83.08,🟡 Warning
+54,74.18,🔴 High Risk
+56,49.99,🔴 High Risk
+57,84.72,🟡 Warning
+58,78.8,🟡 Warning
+59,82.53,🟡 Warning
+60,78.43,🟡 Warning
+62,43.73,🔴 High Risk
+64,61.05,🔴 High Risk
+65,54.82,🔴 High Risk
+66,83.22,🟡 Warning
+67,57.44,🔴 High Risk
+69,69.86,🔴 High Risk
+71,64.93,🔴 High Risk
+72,85.43,🟡 Warning
+73,65.9,🔴 High Risk
+74,84.95,🟡 Warning
+75,80.63,🟡 Warning
+76,84.42,🟡 Warning
+77,84.98,🟡 Warning
+78,48.56,🔴 High Risk
+79,87.21,🟡 Warning
+80,82.85,🟡 Warning
+81,53.42,🔴 High Risk
+82,83.37,🟡 Warning
+83,82.38,🟡 Warning
+84,78.68,🟡 Warning
+85,54.05,🔴 High Risk
+86,84.64,🟡 Warning
+87,85.47,🟡 Warning
+88,85.48,🟡 Warning
+89,85.26,🟡 Warning
+90,58.35,🔴 High Risk
+91,65.46,🔴 High Risk
+92,47.11,🔴 High Risk
+93,58.56,🔴 High Risk
+94,84.98,🟡 Warning
+95,82.6,🟡 Warning
+96,58.73,🔴 High Risk
+97,69.31,🔴 High Risk
+98,65.88,🔴 High Risk
+99,67.3,🔴 High Risk
+100,69.67,🔴 High Risk
+101,70.12,🔴 High Risk
+102,70.17,🔴 High Risk
+103,67.85,🔴 High Risk
+104,84.84,🟡 Warning
+105,81.94,🟡 Warning
+106,84.46,🟡 Warning
+107,84.63,🟡 Warning
+108,80.7,🟡 Warning
+109,85.33,🟡 Warning
+110,83.37,🟡 Warning
+111,83.95,🟡 Warning
+112,86.18,🟡 Warning
+113,57.85,🔴 High Risk
+115,61.82,🔴 High Risk
+116,84.16,🟡 Warning
+117,66.69,🔴 High Risk
+118,71.1,🔴 High Risk
+119,68.17,🔴 High Risk
+122,84.54,🟡 Warning
+123,83.63,🟡 Warning
+124,85.38,🟡 Warning
+125,84.07,🟡 Warning
+126,85.45,🟡 Warning
+127,85.31,🟡 Warning
+128,84.01,🟡 Warning
+129,84.38,🟡 Warning
+130,78.86,🟡 Warning
+131,81.69,🟡 Warning
+132,83.05,🟡 Warning
+133,82.25,🟡 Warning
+134,81.3,🟡 Warning
+135,78.43,🟡 Warning
+136,83.41,🟡 Warning
+137,85.18,🟡 Warning
+138,80.96,🟡 Warning
+139,85.4,🟡 Warning
+140,78.56,🟡 Warning
+141,81.43,🟡 Warning
+142,72.46,🔴 High Risk
+143,82.39,🟡 Warning
+144,53.77,🔴 High Risk
+145,67.46,🔴 High Risk
+146,78.9,🟡 Warning
+147,83.41,🟡 Warning
+148,78.99,🟡 Warning
+150,82.26,🟡 Warning
+151,82.23,🟡 Warning
+152,80.84,🟡 Warning
+153,84.61,🟡 Warning
+154,80.47,🟡 Warning
+155,84.43,🟡 Warning
+156,85.01,🟡 Warning
+157,60.55,🔴 High Risk
+158,84.19,🟡 Warning
+159,83.72,🟡 Warning
+160,58.49,🔴 High Risk
+161,51.53,🔴 High Risk
+162,55.06,🔴 High Risk
+164,66.85,🔴 High Risk
+165,82.85,🟡 Warning
+166,56.86,🔴 High Risk
+167,84.35,🟡 Warning
+168,84.48,🟡 Warning
+169,82.47,🟡 Warning
+170,84.64,🟡 Warning
+171,82.47,🟡 Warning
+172,66.57,🔴 High Risk
+173,84.1,🟡 Warning
+174,83.25,🟡 Warning
+175,82.37,🟡 Warning
+176,87.65,🟡 Warning
+177,85.65,🟡 Warning
+178,88.26,🟢 Safe
+179,88.22,🟢 Safe
+181,80.4,🟡 Warning
+183,50.94,🔴 High Risk
+184,63.85,🔴 High Risk
+185,81.5,🟡 Warning
+186,82.87,🟡 Warning
+187,82.31,🟡 Warning
+188,85.81,🟡 Warning
+189,57.37,🔴 High Risk
+190,48.24,🔴 High Risk
+191,80.76,🟡 Warning
+193,80.35,🟡 Warning
+194,57.22,🔴 High Risk
+195,79.25,🟡 Warning
+196,60.32,🔴 High Risk
+197,81.29,🟡 Warning
+198,76.89,🟡 Warning
+199,78.87,🟡 Warning
+200,84.06,🟡 Warning
+201,84.83,🟡 Warning
+202,69.2,🔴 High Risk
+203,84.98,🟡 Warning
+204,55.99,🔴 High Risk
+205,86.45,🟡 Warning
+206,86.11,🟡 Warning
+207,81.86,🟡 Warning
+208,83.18,🟡 Warning
+209,86.89,🟡 Warning
+210,66.12,🔴 High Risk
+211,77.54,🟡 Warning
+212,78.65,🟡 Warning
+213,64.69,🔴 High Risk
+214,82.55,🟡 Warning
+215,85.1,🟡 Warning
+216,82.75,🟡 Warning
+217,86.64,🟡 Warning
+218,80.37,🟡 Warning
+219,85.52,🟡 Warning
+220,59.45,🔴 High Risk
+221,82.9,🟡 Warning
+222,65.03,🔴 High Risk
+223,60.84,🔴 High Risk
+224,86.82,🟡 Warning
+225,86.82,🟡 Warning
+226,63.31,🔴 High Risk
+227,58.74,🔴 High Risk
+228,84.8,🟡 Warning
+229,60.73,🔴 High Risk
+230,66.14,🔴 High Risk
+231,84.31,🟡 Warning
+232,82.24,🟡 Warning
+233,79.93,🟡 Warning
+234,70.62,🔴 High Risk
+235,43.54,🔴 High Risk
+236,63.47,🔴 High Risk
+237,80.32,🟡 Warning
+238,84.46,🟡 Warning
+239,83.14,🟡 Warning
+240,79.58,🟡 Warning
+241,82.67,🟡 Warning
+243,74.11,🔴 High Risk
+244,22.08,🔴 High Risk
+246,83.02,🟡 Warning
+247,80.26,🟡 Warning
+248,59.81,🔴 High Risk
+249,52.23,🔴 High Risk
+250,85.59,🟡 Warning
+251,68.58,🔴 High Risk
+252,64.72,🔴 High Risk
+254,69.16,🔴 High Risk
+255,83.09,🟡 Warning
+256,65.01,🔴 High Risk
+257,84.46,🟡 Warning
+258,70.74,🔴 High Risk
+259,53.39,🔴 High Risk
+260,61.97,🔴 High Risk
+261,54.58,🔴 High Risk
+262,60.19,🔴 High Risk
+263,82.8,🟡 Warning
+264,52.24,🔴 High Risk
+265,63.0,🔴 High Risk
+266,79.68,🟡 Warning
+267,56.65,🔴 High Risk
+268,68.26,🔴 High Risk
+269,71.98,🔴 High Risk
+270,61.81,🔴 High Risk
+271,79.57,🟡 Warning
+272,54.64,🔴 High Risk
+273,83.83,🟡 Warning
+274,79.6,🟡 Warning
+275,62.46,🔴 High Risk
+276,85.69,🟡 Warning
+277,84.89,🟡 Warning
+278,81.55,🟡 Warning
+279,82.9,🟡 Warning
+280,59.32,🔴 High Risk
+281,81.16,🟡 Warning
+282,82.38,🟡 Warning
+283,83.09,🟡 Warning
+284,75.75,🟡 Warning
+286,61.11,🔴 High Risk
+287,68.35,🔴 High Risk
+288,82.82,🟡 Warning
+289,80.91,🟡 Warning
+290,62.95,🔴 High Risk
+293,55.07,🔴 High Risk
+294,57.23,🔴 High Risk
+295,84.92,🟡 Warning
+299,63.2,🔴 High Risk
+300,46.42,🔴 High Risk
+301,58.56,🔴 High Risk
+304,79.7,🟡 Warning
+305,60.27,🔴 High Risk
+306,59.7,🔴 High Risk
+307,85.67,🟡 Warning
+308,65.14,🔴 High Risk
+309,64.58,🔴 High Risk
+310,68.67,🔴 High Risk
+311,74.07,🔴 High Risk
+312,62.07,🔴 High Risk
+313,66.49,🔴 High Risk
+314,53.87,🔴 High Risk
+316,65.63,🔴 High Risk
+317,63.22,🔴 High Risk
+318,67.48,🔴 High Risk
+319,66.94,🔴 High Risk
+320,63.16,🔴 High Risk
+321,62.51,🔴 High Risk
+322,57.85,🔴 High Risk
+323,63.65,🔴 High Risk
+324,56.4,🔴 High Risk
+325,70.96,🔴 High Risk
+326,64.77,🔴 High Risk
+329,68.36,🔴 High Risk
+330,48.21,🔴 High Risk
+332,68.15,🔴 High Risk
+333,70.69,🔴 High Risk
+334,43.91,🔴 High Risk
+335,55.1,🔴 High Risk
+336,66.36,🔴 High Risk
+337,60.39,🔴 High Risk
+338,61.69,🔴 High Risk
+340,50.04,🔴 High Risk

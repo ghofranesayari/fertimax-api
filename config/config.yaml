@@ -1,0 +1,13 @@
+# Metadata
+project_name: "fertility_prediction_v1"
+
+# I/O Paths (Where the data lives inside the container)
+data:
+  input_path: "/app/data/raw.csv"
+  output_path: "/app/artifacts"
+
+# Hyperparameters (The knobs for the model)
+training:
+  model_type: "random_forest"
+  n_estimators: 100
+  random_state: 42
